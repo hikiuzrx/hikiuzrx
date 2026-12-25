@@ -262,7 +262,7 @@ Queue: BullMQ backed by Redis
 
 ## 📈 **Contribution Activity**
 
-<img src="https://streak-stats.demolab.com/?user=hikiuzrx&theme=radical&hide_border=true&background=0D1117&stroke=F85D7F&ring=F85D7F&fire=F8D866&currStreakLabel=F85D7F&v=20261223" alt="GitHub streak stats" />
+<img src="https://streak-stats.demolab.com/?user=hikiuzrx&theme=radical&hide_border=true&background=0D1117&stroke=F85D7F&ring=F85D7F&fire=F8D866&currStreakLabel=F85D7F&timezone=Africa/Algiers&v=20261225" alt="GitHub streak stats" />
 
 <br/><br/>
 
